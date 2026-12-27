@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KKPDoo Uploader (StudioHub) — Short-Form Creator Publishing Tool</title>
+  <style>
+    :root { --bg:#0b1020; --card:#131b2e; --border:#25314d; --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; --tt:#00e5d4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 20px 72px; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; border-bottom:1px solid var(--border); padding-bottom:18px; margin-bottom:32px; }
+    .brand { font-weight:800; font-size:20px; display:flex; align-items:center; gap:10px; }
+    .badge { background:linear-gradient(135deg,#f59e0b,#ef4444); color:#0b1020; font-size:11px; padding:3px 8px; border-radius:6px; font-weight:800; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-weight:600; font-size:14px; }
+    nav a:hover { color:var(--text); }
+    .hero h1 { font-size:34px; line-height:1.2; margin:0 0 12px; }
+    .hero p { color:var(--muted); font-size:16px; max-width:680px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:30px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:16px; color:var(--tt); }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="badge">KKPDOO</span> KKPDoo Uploader (StudioHub)</div>
+      <nav>
+        <a href="./index.html">Home</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Desktop Publishing Hub for Original Animated Shorts</h1>
+      <p>
+        <strong>KKPDoo Uploader (StudioHub)</strong> is a local desktop studio tool built for our animation studio
+        to review, prepare metadata, and publish original vertical short-form videos to our authorized
+        <strong>TikTok</strong>, <strong>YouTube Shorts</strong>, and <strong>Facebook Reels</strong> channels.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Official OAuth 2.0 Integration</h3>
+        <p>Creators explicitly authenticate their own TikTok account via TikTok Login Kit (PKCE) and can revoke access at any time.</p>
+      </div>
+      <div class="card">
+        <h3>Full Creator Control</h3>
+        <p>Before every Direct Post, the app queries TikTok Creator Info, lets the creator edit captions, choose privacy level, configure Comment/Duet/Stitch, disclose commercial content, and confirm TikTok's Music Usage terms.</p>
+      </div>
+      <div class="card">
+        <h3>Local-First Privacy</h3>
+        <p>Video files and OAuth tokens stay strictly on the creator's local workstation. No third-party tracking, ad networks, or external cloud resale of user data.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3 style="color:#f59e0b;">How KKPDoo Uploader Uses TikTok APIs</h3>
+      <p style="color:#cbd5e1;">
+        1. <strong>Login Kit (user.info.basic):</strong> Displays the creator's TikTok nickname and avatar so the creator verifies the target account.<br />
+        2. <strong>Content Posting API (video.upload / video.publish):</strong> Queries <code>/v2/post/creator_info/query/</code> for privacy options and duration limits, uploads original studio MP4 videos directly from local storage via <code>FILE_UPLOAD</code>, and polls <code>/v2/post/publish/status/fetch/</code> to report publish status.
+      </p>
+    </section>
+
+    <footer>
+      <span>© 2026 KKPdoo Studio. All rights reserved.</span>
+      <span>
+        <a href="./terms.html">Terms of Service</a> ·
+        <a href="./privacy.html">Privacy Policy</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — KKPDoo Uploader (StudioHub)</title>
+  <style>
+    :root { --bg:#0b1020; --card:#131b2e; --border:#25314d; --text:#f1f5f9; --muted:#94a3b8; --accent:#f59e0b; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:820px; margin:0 auto; padding:42px 20px 64px; }
+    a { color:var(--accent); }
+    h1 { margin:0 0 6px; }
+    .date { color:var(--muted); font-size:13px; margin-bottom:24px; }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; }
+    h2 { font-size:18px; margin-top:24px; color:#fde68a; }
+    p, li { color:#cbd5e1; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="./index.html">← Back to KKPDoo Uploader</a></p>
+    <h1>Privacy Policy</h1>
+    <div class="date">Last updated: December 27, 2026</div>
+    <div class="box">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>KKPDoo Uploader (StudioHub)</strong> is a self-hosted desktop application that runs locally on the creator's own computer.
+        We respect your privacy and collect only the minimum data required to authenticate your social media accounts and publish videos that you explicitly initiate.
+      </p>
+
+      <h2>2. Data Accessed via TikTok &amp; Other Official APIs</h2>
+      <ul>
+        <li><strong>Basic Profile Info (<code>user.info.basic</code>):</strong> Your TikTok <code>open_id</code>, display nickname, and avatar URL, used solely to confirm which account is connected in the local dashboard.</li>
+        <li><strong>Creator Publishing Metadata (<code>creator_info</code>):</strong> Your available privacy options, interaction defaults (comment/duet/stitch), and maximum video duration so the App renders compliant publishing controls.</li>
+        <li><strong>OAuth Tokens:</strong> Access tokens and refresh tokens granted during OAuth 2.0 sign-in, stored locally on your machine to perform uploads requested by you.</li>
+        <li><strong>Video Files &amp; Captions:</strong> Local MP4 files and metadata you select are transmitted directly from your machine to the official platform API endpoints (TikTok, YouTube, Facebook).</li>
+      </ul>
+
+      <h2>3. Storage &amp; No Third-Party Sharing</h2>
+      <p>
+        All OAuth credentials, project configurations, and publish history are stored strictly on your local computer inside the application's local data directory.
+        We do <strong>not</strong> operate external tracking servers, do <strong>not</strong> sell or rent user data, and do <strong>not</strong> share your tokens or videos with any third party other than the official social platform APIs you choose to publish to.
+      </p>
+
+      <h2>4. Data Retention &amp; Revocation</h2>
+      <p>
+        You may revoke KKPDoo Uploader's access at any time from your TikTok account settings (<em>Settings &amp; privacy → Security &amp; permissions → Apps and services permissions</em>), Google Account permissions, or Facebook Business Integrations.
+        You may delete all locally stored tokens and history at any time by deleting the local <code>data/</code> directory on your computer.
+      </p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as platform API requirements evolve. For privacy inquiries or data deletion requests, please contact KKPdoo Studio via our official channel <strong>KKPdoo</strong> or the registered developer contact email.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
